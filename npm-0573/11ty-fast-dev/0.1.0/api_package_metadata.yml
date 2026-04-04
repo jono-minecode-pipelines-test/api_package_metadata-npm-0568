@@ -1,0 +1,56 @@
+{
+    "name": "11ty-fast-dev",
+    "version": "0.1.0",
+    "description": "11ty-fast-dev",
+    "main": "index.js",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/samthor/11ty-fast-dev.git"
+    },
+    "author": {
+        "name": "Sam Thorogood",
+        "email": "sam.thorogood@gmail.com"
+    },
+    "license": "Apache-2.0",
+    "bugs": {
+        "url": "https://github.com/samthor/11ty-fast-dev/issues"
+    },
+    "homepage": "https://github.com/samthor/11ty-fast-dev#readme",
+    "dependencies": {
+        "node-fetch": "^2.6.1"
+    },
+    "gitHead": "58b1b153ae88bb0ba4e0cfd78e4a81ff6b192599",
+    "_id": "11ty-fast-dev@0.1.0",
+    "_nodeVersion": "15.2.0",
+    "_npmVersion": "7.0.10",
+    "dist": {
+        "integrity": "sha512-zoHAT7tTWmh/qJxh7bWWhplQFWVbqCFrrldFLcUiCssAYaJmO9cFWLpxe1jy36DYOvXS51pshsFohqAerQTE9g==",
+        "shasum": "ae8a3f58a3abadf57655e43ae3a5bbd816151ff4",
+        "tarball": "https://registry.npmjs.org/11ty-fast-dev/-/11ty-fast-dev-0.1.0.tgz",
+        "fileCount": 7,
+        "unpackedSize": 22128,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf0v+bCRA9TVsSAnZWagAAb6cP/iruwXZsIy8EQpMxR2Ne\nkM9iNvymKHHMKkEbFx6OMDnBCWrBGenWGcGGHOyxDOpYm+86UcEe1ixXmolD\nQMTm3btU9jvN6LbqSxzI7UPTm28gi+SnqaLjjqN2DUJsvF/RcH1+8VsaYxxP\nxBMTKfld4gWR/MQ1qkgssTauE4qbXPPaKPHcq8qiLS4K2vS4ElgAFyzepCKQ\nVo9ZOIY+6J87zsBRThyR3BzCnpdopXpIMmYm6S+DrA7fQAoVQf8MewllA8XD\n8gMgzB1xZ34bEYaLv+z1fVw+SgQba/lpMOasgs+Q+FST1d2EcGVxyjOC5zQd\nxUn6UVGfTgwxy8Qovt/2eh0R2jWnMN5RQcRlAdq1c/PK/JGLyYJH3goKtwAi\nIBtcd2+lUul/fAJN4Q6byJ2YnwhbBAEdrZgGD28wCKfg87sNCL9Cg9yQH4nF\n0YJLLrMnnySdy2s4vUK/qeR2FPg8kIlLUJPtocp2Aia1tikyXMJs5LbY+uW0\nc8jNdcALe31D3seDOGjCrE3hrgSmncyk+tMNjxyZoJ7r+w3lFqE6bJyfcI90\n87kmj9JNZkney7mXvNVzLVKerWHltEfou+Vr8a1XF8QolqmM4fu9YtkmYtL3\nFusyGGQ9qflTF9illwO2lY5Y/l05d1vbVaO1ZpxLeNhr1CYFTDpoCaF9g/iJ\nrOJ6\r\n=Z+I5\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDOyZlRgaTcfppMkjqd783CK1Hp/9yzthF75S/Sew7QGQIgZ5gyeyHJ3A2EXg8aycgIbrPCxhJAkG/iuYbZNqHCEvs="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "samthor",
+        "email": "sam.thorogood@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "samthor",
+            "email": "sam.thorogood@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11ty-fast-dev_0.1.0_1607663514987_0.3499696252912994"
+    },
+    "_hasShrinkwrap": false
+}

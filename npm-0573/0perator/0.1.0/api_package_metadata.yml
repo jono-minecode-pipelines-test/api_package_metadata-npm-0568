@@ -1,0 +1,73 @@
+{
+    "name": "0perator",
+    "version": "0.1.0",
+    "author": {
+        "name": "Tiger Data"
+    },
+    "_id": "0perator@0.1.0",
+    "maintainers": [
+        {
+            "name": "ceviantiger",
+            "email": "mat@tigerdata.com"
+        }
+    ],
+    "bin": {
+        "0perator": "dist/index.js"
+    },
+    "dist": {
+        "shasum": "fd6480f6341f0dce9169e4cad4d3d695be8b8bcd",
+        "tarball": "https://registry.npmjs.org/0perator/-/0perator-0.1.0.tgz",
+        "fileCount": 22,
+        "integrity": "sha512-B/6eNCJiVbqBVENtxYAx6wDxuFBUNryy1B9V++hxYZdBxUn+eEy+o6V+AkuU1IKQShwFkMAnImLUHvZegl+uYw==",
+        "signatures": [
+            {
+                "sig": "MEUCIQD1UYbfaFciSCguA4+43sIaZMmYKV4iZWNlAqy0VL7zbAIgblsmzcB66EtDjfDflWYrILE2NZLnUOJOunajGqdkmpU=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 37472
+    },
+    "type": "module",
+    "gitHead": "0e17e7a18958636d1a6e428f1b54814ddfbeff6e",
+    "scripts": {
+        "dev": "tsx src/index.ts",
+        "lint": "biome check",
+        "build": "tsc && shx chmod +x dist/*.js",
+        "start": "node dist/index.js",
+        "watch": "tsc --watch",
+        "format": "biome format --write",
+        "dev:mcp": "tsx src/index.ts mcp start",
+        "prepare": "npm run build",
+        "lint:fix": "biome check --fix",
+        "inspector": "npx @modelcontextprotocol/inspector tsx src/index.ts mcp start",
+        "preuninstall": "node dist/scripts/cleanup.js"
+    },
+    "_npmUser": {
+        "name": "ceviantiger",
+        "email": "mat@tigerdata.com"
+    },
+    "_npmVersion": "11.6.2",
+    "description": "Build full-stack applications instantly through natural conversation",
+    "directories": {},
+    "_nodeVersion": "25.2.1",
+    "dependencies": {
+        "zod": "^3.25.76",
+        "commander": "^14.0.2",
+        "picocolors": "^1.1.1",
+        "gray-matter": "^4.0.3",
+        "@inquirer/prompts": "^8.0.2",
+        "@tigerdata/mcp-boilerplate": "^0.8.0"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "shx": "^0.4.0",
+        "tsx": "^4.20.6",
+        "typescript": "^5.9.3",
+        "@types/node": "^24.10.1",
+        "@biomejs/biome": "^2.3.8"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/0perator_0.1.0_1765209167293_0.252913892994018",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

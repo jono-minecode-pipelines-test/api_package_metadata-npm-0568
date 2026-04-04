@@ -1,0 +1,45 @@
+{
+    "name": "10-22-ly-copy",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "10-22-ly-copy@1.0.0",
+    "_nodeVersion": "14.13.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-GbctcqQDqvYJjJRPCDaTgNTTrPX/9oF8U5vTQAsPevTdkn3z24yw2LNwXBj1VWQIyQrxGFlwSCXBVhAPMUFF5g==",
+        "shasum": "a9306ff3a75fdd56c79597377d9780a6b1c08228",
+        "tarball": "https://registry.npmjs.org/10-22-ly-copy/-/10-22-ly-copy-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 1055,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfkPQVCRA9TVsSAnZWagAAki0QAJ04t19N5/Uvppbj54/g\nxcrSn132WwX4f7XVkevtOslaVSKIYj3ugIvSn7pqKNn4Qz60uA4yvIxLUrKf\ndC2/XlEHUBQgdoywVQCgbcqJsPyIpsmdUfVeutNOD6da2HeXevHmwdCyw74E\n2J9wzwm+YjIOts1m/lZbxGYNjWrSIU3CsLiyOEMd1U+YBGMzchNSKNQOMEhO\noqtHaxAPTe0VshhZGuTJML5Vc29I4n+X/h/U01okkeg8JJC5jmP0zc0m1p0r\n3td3dcXl2Cl3FHC142M+qzz+h40Igm1f5h16AWN9iEKqTN1wWGAJph8CxCnD\nbirwVvbmpKMEoH1jonj9FEW6bcRZOH4eCynCfzal81+nWy+W2iyGDPSGfUOD\nEan2WVn3Fq4tcx9KizPaAp8ndHfCWrLsOse4YbgzivV1ZsAh9LsFPxQcCIFG\noR0b68Xq3UIzQSobKDU5XvJlecLWhNjwzXERSIV7bua32dq92Rlr9b+QRF30\nnQ5xz9ugNXgHxMbpf5bMVv3CI+vrYp3Uvcb0nf3cevAev59v73vwA/Sx2ers\na4UhOi2l4cmNJUngZPXLKUdzdrpxuyJj4uGaCrtgIyfGpkF4vsPsBV8gqS3I\nf1UHl/IzY8x7jhveRfXMuh2T+MAXfeCMgvDj6AySY1EUMedJVZfOcQuqRSFw\n+kQ4\r\n=IUHJ\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDKzIqR7kO3rNf5a6OVadL1hue2up56IJIFhd70fCWd9QIhAJJorrUF2MXTF9B5kON11Cupd5iCM4GUENb36Yks3R7k"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "lyssx",
+            "email": "185033685@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "lyssx",
+        "email": "185033685@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10-22-ly-copy_1.0.0_1603335188594_0.8124189628032534"
+    },
+    "_hasShrinkwrap": false
+}

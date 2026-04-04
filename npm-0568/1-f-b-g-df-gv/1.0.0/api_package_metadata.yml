@@ -1,0 +1,45 @@
+{
+    "name": "1-f-b-g-df-gv",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1-f-b-g-df-gv@1.0.0",
+    "_nodeVersion": "14.17.6",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-nI+/pSmO/lAHxy3Or70h5OPAX0VEYYuX2wATEGStLBYR8FxXB+7YUAtWVuymqhiXE5FJC4fr5ucTMqZC/C9Gxw==",
+        "shasum": "978f3d574529b148bed5c6c45c7e9941c848e0ea",
+        "tarball": "https://registry.npmjs.org/1-f-b-g-df-gv/-/1-f-b-g-df-gv-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 242,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJh1vfUCRA9TVsSAnZWagAAS9kP/1E0O2TfMvZBJ8TFzP+q\nkIqD79pDKXZnif6F2U2tC4M8h2eYIFItuxF3yiGnRRM3/rqyQltViPsgLq2P\ngMYjaQNR9Lc97+JvGHVsBbj01ALHC4Uz2kBKpZVQV4T6PNj6pCM9T1yXzWX+\nsvqZBrtpWS3eAqX2XSbFgpxlXRVj78MD9gRrh1f85Pl94ZXKMmhBTTILMpQs\n9/oj3NMIWIDzNlz1hJ3la7TbvsVQlNLXTGTk53BafYQDUxPSzWu/Absy9HBv\n6b4K/OoX8x/5afYjfd8ElZZx23m8flrQUJVNWxdE+J5IONKJ+/a8WYmwRfSr\nDpD/Z35ngcsvmbDsfYHS8rIYXpR3+WZxCnrvIZoqzX98E/Bb+EGDlK8NAgwt\npJnRTa5f2ztSsRfOoUmsOTOj7Bq3/ULh9in7TnK/pQBuiVNwx3lsbim83RTz\n8rmaVTuosyhy9vbfENWyGJxSGrIE0gAZ7edQeNAdjkMOSs8teNInkCnuYuKc\nP4+WjA7dModvXjXyGCfKeoDeVm+zxqXj7Qz4pC+Tvr9rANt/GrAFVwSepL9n\napdixIdFszxZDmJ17gtsMHouEYtRjwKDMln5JHUhx2DGh4ua5CYuyt127qZC\nuMYgPDR/NkCJx+VjvTM4W8zBoiPSOEK1RUB41EyzOU3T3RyN/Yf3I0DKwmAT\n3xAQ\r\n=wQJV\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCID5azjfmRKa8r2qH+aGYNMoRNgszYDHQcM7kG9AxARgnAiEA1Q/sM3bSNazsBJmEWwHU/7n1v9e4qMsHFG16PT/8EZ0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mengxiangkang",
+        "email": "1603833246@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mengxiangkang",
+            "email": "1603833246@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-f-b-g-df-gv_1.0.0_1631845701140_0.5527876934371154"
+    },
+    "_hasShrinkwrap": false
+}

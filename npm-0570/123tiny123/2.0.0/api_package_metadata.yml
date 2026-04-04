@@ -1,0 +1,52 @@
+{
+    "name": "123tiny123",
+    "version": "2.0.0",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/mjharsh29/123tiny123.git"
+    },
+    "main": "index.js",
+    "keywords": [
+        "tiny",
+        "npm",
+        "package"
+    ],
+    "gitHead": "61d2961412086888b0d8880aefecdecbef2a9c4d",
+    "bugs": {
+        "url": "https://github.com/mjharsh29/123tiny123/issues"
+    },
+    "homepage": "https://github.com/mjharsh29/123tiny123#readme",
+    "_id": "123tiny123@2.0.0",
+    "_nodeVersion": "10.16.0",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-iIQ2bkXKf7vKasb9iDVIQT7xCD0ArdGT5ny0xS5rso8BC472b0vxl4abITk30CH2uHxs3tdLoKw6uLPp93jjAQ==",
+        "shasum": "ab616f129f1b4c5da3f7887137fb30174248ddb7",
+        "tarball": "https://registry.npmjs.org/123tiny123/-/123tiny123-2.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 437,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJe9HTaCRA9TVsSAnZWagAAePwP/i1LCofbZO2jeauaBISJ\navsMetN5yp/o3lORKGMDI/zB9BnReGJsO/5GHSWhYjq4tyN0LrJpxX1UfJhA\nKt1PsFK9a1XpZiqaeO1hfT5cnxyNy2B1QAikUzvpvHgNeYDvl2sxLzoTw4bK\n1JOwp6jfuO7xw0oj5NDlQkFyr5xbs4GIQvRZVTsaeSvECBau9abc5OHLM2YI\noWm/MZIES0u7y4iGoaiilD1pu/g6hl/2XY+km1DRflULFZiF7wUMYbBZuJQF\n5LaY0sYWGVePEH2VPM70ctPRezf0Qe4bpLlgEyzT4CVFRadjhK8uQa1JD650\naMriieNdEJLBTQslq3Nyc9OMnMiNJ5RQItDoIwytF8ezAamCKawk2TK0emgp\nZAII/uYAr+ji26EPF8hQBNxC/dpMDHbL3wz1vTYskNpQm6XlonsLfqByTrVd\nfEK6LyICJ1HoaI6kgs6r9L0289Z108V0tmDV+dkbLw0XaSnVKaWkaPvkms6p\nC4GT6SnrvpHM1AQ8Fh2fICGsmplbIz/SVycDuEGiXJ0qR+r5QQsMDAgzyot9\nLOA3PnEdJ5oebQ7NIOPDXX0yk8cpta6UkL+xH8PwWVH57jXBIL9btA/F75nJ\ni9dnvQIOcZggxAjCYh/ohTCwdYQZzHZq2oZ/bO/M1xO73SnrWPS4Pgt1pNr+\nMB2b\r\n=AVGm\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDDpCTsQWOpMe8OolyB8xX1yKZo+sXzK+VXQeyaxG+vjAIgVIRTA+DVxDpC3oUC9XqaSGWKeIZICOwSThLB4XWXdpQ="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "harsh.malde",
+            "email": "mjharsh29@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "harsh.malde",
+        "email": "mjharsh29@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123tiny123_2.0.0_1593079002341_0.665830583682022"
+    },
+    "_hasShrinkwrap": false
+}

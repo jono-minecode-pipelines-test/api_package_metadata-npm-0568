@@ -1,0 +1,37 @@
+{
+    "name": "123tiny123",
+    "version": "1.0.1",
+    "_id": "123tiny123@1.0.1",
+    "_nodeVersion": "10.16.0",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-0kp2xfa/9Naw05bUEd2sL8pi3aW4mCceFaNk5C+qPq/BEV96ASdn+om88qr3sayqvO48xWJMfiFnL4Gp5HdZjw==",
+        "shasum": "613b799895b4ac1882cd42f54111c6da3d03abdd",
+        "tarball": "https://registry.npmjs.org/123tiny123/-/123tiny123-1.0.1.tgz",
+        "fileCount": 1,
+        "unpackedSize": 55,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJe9G7nCRA9TVsSAnZWagAAD6YQAJEhAPOoThYrbo4odKlJ\nCCdmctsEnGGwltICauLwORg5VD4cX3osA0eapGzXvs3EHXayvIrPvmN6OVPD\nK/5Q+0Od3o92XQFH0dk37tTenA5Ta7zI4IMLhfAE4A+bIT5iIOK0hThg+YCj\nAh08KIg9ghEZOyWUt1Tz7Jkgnv6rGwRHwlALRZ71hu9DZte+Mvr4TQ/z6/Um\nm8ZjNvfq4kMVikDjWmOl+ofNG7AEKM+c+Rj0v70er6TzXeU8F6ViSzmAbCz+\n6pP+Yvc6KGBAyDVYyaH21z44p8H8JI/MA4QTmjgnY5h6RHE2PG1n8pZiZ0et\nRzUr4HtJJL+3sSM7eWxk3uB6XUb7Nt85VJ1IgtwyrhZXNsaP5ZnVLSUom4Da\nd7RIZfBlPtQsdgf0dWcZwNfpSocCvMjez0DFojdZ82/D52+M6k/9Z+57/D0x\nPrj4UWiUJnZV0otQfJ7L+YrLPA8a3D+JB3k5ol/lEQ6Cv412SSPpGA662eQN\nAv9oEeejlt7PTVW6q4Cdiim9x6+TI4Ow85+9P2lH54dV7WBRHFkLn8b52Ozi\nDc2meQ4FN7XN4Tum2nqkfcKpjOfQKsS0Y315rjzUBXoskMEnq/cqt9my6CUW\nLiVrQF/3x61EWuS2+eIxPQi9rlrju9c8Fl/WIEg2WbJRx7+YCYTKqJ3ShIdX\ngsOg\r\n=WXtj\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHZf/ON+qCMTr4QnTrxccqJwv5Dbgg5tAfcge6Updpo7AiBDH4mGkQtjyALeTtLfWhnA5OyCtQXOc4pwv2qUivTEfg=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "harsh.malde",
+            "email": "mjharsh29@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "harsh.malde",
+        "email": "mjharsh29@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123tiny123_1.0.1_1593077479132_0.9772140307715325"
+    },
+    "_hasShrinkwrap": false
+}

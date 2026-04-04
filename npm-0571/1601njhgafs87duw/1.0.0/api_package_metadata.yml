@@ -1,0 +1,43 @@
+{
+    "name": "1601njhgafs87duw",
+    "version": "1.0.0",
+    "description": "",
+    "main": "mou.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1601njhgafs87duw@1.0.0",
+    "_npmVersion": "5.5.1",
+    "_nodeVersion": "8.9.3",
+    "_npmUser": {
+        "name": "zmdhx1314521",
+        "email": "694825691@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-rI/ZcD4tocLgS84YGm/Y0GKlXcllE3AZzi1I4tcp0Ws5xANK0ErsV623xyOITocE6hvpc42jloguqfJPC0oaiA==",
+        "shasum": "eb9d186b7770e85ff19ac9881bcc6715e0408581",
+        "tarball": "https://registry.npmjs.org/1601njhgafs87duw/-/1601njhgafs87duw-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 262,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD569eLQ7xxk/1Zo8VeNWPN8I26JBo6LMhcSF/2anRhYQIhAJBNVP7AWUQlj6IJFDN9pDmxzdDd3mbNGQ+yZ4+f4y+O"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "zmdhx1314521",
+            "email": "694825691@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1601njhgafs87duw_1.0.0_1520776791213_0.22943928402443436"
+    },
+    "_hasShrinkwrap": false
+}

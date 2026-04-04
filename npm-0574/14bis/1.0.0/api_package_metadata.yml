@@ -1,0 +1,71 @@
+{
+    "name": "14bis",
+    "version": "1.0.0",
+    "description": "Machine to make all KDD of dumont",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/getdumont/14bis.git"
+    },
+    "keywords": [
+        "node",
+        "python",
+        "rust",
+        "appa",
+        "kdd",
+        "twitter"
+    ],
+    "author": {
+        "name": "Guilherme Diego",
+        "email": "guilherme.albino.francisco@gmail.com"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/getdumont/14bis/issues"
+    },
+    "homepage": "https://github.com/getdumont/14bis#readme",
+    "dependencies": {
+        "appa": "file:../../appa/appa-js",
+        "bluebird": "^3.5.1",
+        "node-env-file": "^0.1.8",
+        "request": "^2.85.0",
+        "twitter": "^1.7.1"
+    },
+    "gitHead": "b5a97245c467824028b7fe67fb03a88b5cb25222",
+    "_id": "14bis@1.0.0",
+    "_npmVersion": "5.2.0",
+    "_nodeVersion": "6.11.3",
+    "_npmUser": {
+        "name": "guidiego",
+        "email": "guidiego.expgames@gmail.com"
+    },
+    "dist": {
+        "integrity": "sha512-qd5ZW7lz/nASDoH6kJi/2KXrwYXNB1OfHElaNAXRt35X1jpZzSYQgiYwqD6ck9LCk/D7v2OXZGZw1gUF3RBo7A==",
+        "shasum": "48c5906c0899afc43c4ccfbbc43b410e2cbbb66e",
+        "tarball": "https://registry.npmjs.org/14bis/-/14bis-1.0.0.tgz",
+        "fileCount": 16,
+        "unpackedSize": 6823714,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJa2olXCRA9TVsSAnZWagAARhkP/1FkOvFuv7aPQFMQSCSw\nAZr2p5skcArevmo5Zi/szkND00TESUAz44aoiUzg2TzfdPDng3AmOQpZ9OR2\nE6QN3wKKyJCba07hbB6xsHJO4Y3wqzC3XfVZVkuopRRPal5ZYRx742G1IfhQ\nbW/bPGK5NBDR0n5gcbUwwEY51D1iCVNPj7WcPlV2BBWMmw+lc05favJAQyC+\nmzpl71/Yaz63fpGyENW+VikyuFJGB7x1IQmdXwA341sE6mMTOKc9lyzG9hKL\nEmL+DkBIy4ZZ78DC7gjGuk6znNd7FcN5jMwtBW63eeP2t8fuvPwBisGLZIGB\nVddXzUePhTKezZxZw1cHihT6EJkXIy4c/VU8JZkec7WUPwnEio+IpPU/2uap\nnk5f9KgqfXm65Rqz1YPPNE08nQq8mDCaTaltZDjibWgu66r4ctHcNfsTMD/2\ne0C8FagH8/VtSYbKQSDQpTePHqoyVjxQH7zOHlTKchr3eq1v5oW0FNiIn3/a\n46B+Jtld1bJC9Fck3khZ39qe3n1c3qfPKxquXa8TOD9D1M+MjD2hoQz79Lq0\ndJF0RfMVPGnDl5HSFq5s6M+yp7v9F51Ml09DahHOB2+KWgAZEsXgEd7DJnbt\nPJqLJOP41P/YAK6lnUh6iJMVmKlkLhKDZHpEVz9U9AZYcBphtgeZnh7iOSHF\nm4as\r\n=nAnj\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC8oy8ozBH8NhzMy8KehSlyGxOoa4XSKc+sDpq/Qdkc7wIhAKU4a6MxVK0fWOxLl8spH+BiP5zDC0F7NQJF3KK2Dsrn"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "guidiego",
+            "email": "guidiego.expgames@gmail.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/14bis_1.0.0_1524271447264_0.2739656680041167"
+    },
+    "_hasShrinkwrap": false
+}

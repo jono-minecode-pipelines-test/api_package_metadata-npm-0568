@@ -1,0 +1,54 @@
+{
+    "name": "129-atm-project",
+    "version": "1.0.2",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "129-atm-project": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.12.12"
+    },
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "_id": "129-atm-project@1.0.2",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-Bw9pwzbYW3Dbd7AqHR+DtgRxLayAaHgPtJiAvG/Og8xre3N5GqGfip8VyFASNobqfUGaSOc1ph2+UJ7BQilJGA==",
+        "shasum": "236799d17b1fc1508f50818a385a10eca1e9a6c1",
+        "tarball": "https://registry.npmjs.org/129-atm-project/-/129-atm-project-1.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 16816,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICBt82kBE5TsRkkHe/8meYoICSCU2YcX004xvjIMABzAAiEA5VzfvFs+4fzzf5FP2wkBMHkDmOk4CSLdu4aoJLOqHAk="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "khizra",
+        "email": "hhunza462@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "khizra",
+            "email": "hhunza462@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/129-atm-project_1.0.2_1717159997006_0.7353431158767978"
+    },
+    "_hasShrinkwrap": false
+}

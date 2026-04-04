@@ -1,0 +1,79 @@
+{
+    "name": "0perator",
+    "version": "0.2.0",
+    "author": {
+        "name": "Tiger Data"
+    },
+    "_id": "0perator@0.2.0",
+    "maintainers": [
+        {
+            "name": "ceviantiger",
+            "email": "mat@tigerdata.com"
+        }
+    ],
+    "bin": {
+        "0perator": "dist/index.js"
+    },
+    "dist": {
+        "shasum": "dde90cfcace4814c137a22a02b61086f49e0f49a",
+        "tarball": "https://registry.npmjs.org/0perator/-/0perator-0.2.0.tgz",
+        "fileCount": 27,
+        "integrity": "sha512-tQzkG6ii8z0j9aECEvcMQixwIEcsk8Epdf4d6aDScYCW0I84Lqrft8CXmaZ09y1jnwS5X/aQPdoUYTiqa1HXVQ==",
+        "signatures": [
+            {
+                "sig": "MEYCIQCp6L90z7T7rLVzZPtUAVr7Ol+HnW+bUWk7ToBE+8omHwIhALHf43uE6DfJnQBkBwzSoJ3fMuuratcqQYZkhRn9OOzw",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 76455
+    },
+    "type": "module",
+    "gitHead": "771e43a75718b16aefe501f4719c969d7d763c0a",
+    "scripts": {
+        "dev": "tsx src/index.ts",
+        "lint": "biome check",
+        "test": "vitest run",
+        "build": "tsc && shx chmod +x dist/*.js",
+        "start": "node dist/index.js",
+        "watch": "tsc --watch",
+        "format": "biome format --write",
+        "dev:mcp": "tsx src/index.ts mcp start",
+        "prepare": "npm run build",
+        "lint:fix": "biome check --fix",
+        "inspector": "npx @modelcontextprotocol/inspector tsx src/index.ts mcp start",
+        "test:watch": "vitest",
+        "preuninstall": "node dist/scripts/cleanup.js"
+    },
+    "_npmUser": {
+        "name": "ceviantiger",
+        "email": "mat@tigerdata.com"
+    },
+    "_npmVersion": "11.6.2",
+    "description": "Build full-stack applications instantly through natural conversation",
+    "directories": {},
+    "_nodeVersion": "25.2.1",
+    "dependencies": {
+        "zod": "^3.25.76",
+        "dotenv": "^17.2.3",
+        "@antfu/ni": "^28.0.0",
+        "commander": "^14.0.2",
+        "picocolors": "^1.1.1",
+        "gray-matter": "^4.0.3",
+        "comment-json": "^4.4.1",
+        "@clack/prompts": "^0.11.0",
+        "@tigerdata/mcp-boilerplate": "^0.8.0"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "shx": "^0.4.0",
+        "tsx": "^4.20.6",
+        "vitest": "^4.0.15",
+        "typescript": "^5.9.3",
+        "@types/node": "^24.10.1",
+        "@biomejs/biome": "^2.3.8"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/0perator_0.2.0_1765372618059_0.4531640606289704",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

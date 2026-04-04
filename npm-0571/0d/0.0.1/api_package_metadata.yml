@@ -1,0 +1,44 @@
+{
+    "name": "0d",
+    "version": "0.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "0d@0.0.1",
+    "_nodeVersion": "13.1.0",
+    "_npmVersion": "6.12.1",
+    "dist": {
+        "integrity": "sha512-xcgzUax1yjhloBlTdzDxJgojaqEFaP1qeMgFyF3J71Cgsu20+Kr+WcdEFqtTGxSXFTBI9VWiMacXFvGjD0eoJw==",
+        "shasum": "270066ab22ecd4800e6ea68ff08040d5c8575a3f",
+        "tarball": "https://registry.npmjs.org/0d/-/0d-0.0.1.tgz",
+        "fileCount": 1,
+        "unpackedSize": 198,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJd8u57CRA9TVsSAnZWagAAgPAP/RcRZ4VThMBNjNxGXNe4\n7iCCVkq54c5qKKi9VAqtKxsaWQlz1xVxwDOqXY/aOq6n7GFGR9fY0BwIKqtQ\n21w4PscYUcQ/CZJW3hbf0qZsz1w8C8qo8ou4Z1hwhHJuh0XJssvWDi++JvtG\n6U6TLY/gxCoE/r40MhaAnuUUV0JBuHZu78hFPt+LKrHs65Dbhz7VwV0uUJWK\nD4XvHXnb1qhmvwD14HuXw//BY7eIsd+wB2DYef1WaTekKcGfmI74e+PHEkFb\nx/z4ymOPcsdkCbP1P/cPSzONT/goER7I8YO9TZtpBluUeklwqzkeGFNhNFxS\nY2QrglyqI1y5QUfK2ipadQxe0hAIOrxHTg/V2cvZPHMMDb60IOgz2HXbHj1Z\nFyfVSlkace/Tcg/uM0f9z5QTmukM5vxmpW+Ke17duBhB7Lik31PO2d/nLqJQ\n8kFaWmo91DwD/4lrN6yZcOzay+KptS+H9HPESvLKAtKdOxG5zsbxCdd2o7Vd\ncxlEWKX5gybBjFe9RdJJsTGHdOfuvTIdJP2N1U3bxn4wDhFTOiAfN7j3s251\nv7c7nf+WpBzghB9H3nOwXFqvZhw4OhjG85+doPzuEAQHxQF+6Iul+rr0xlkA\np9COVKywAL3PkdHfPZ5fEGWUkCtu+IEM4g+fhf8qXeB/wlntVBhGqVsS5AJA\noKxa\r\n=IVMp\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBmZAUsWIAKkvTO2oQsCib4CP4FW0ABpnvEuySf33J6uAiArHTork32igc6/2E9daH7pqj0U++grJ3LibjTwd3w2MQ=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "sukkaw",
+            "email": "isukkaw@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "sukkaw",
+        "email": "isukkaw@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0d_0.0.1_1576201850971_0.9414325000266355"
+    },
+    "_hasShrinkwrap": false
+}

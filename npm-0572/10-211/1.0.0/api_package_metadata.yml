@@ -1,0 +1,49 @@
+{
+    "name": "10-211",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "dependencies": {
+        "sort_bao": "^1.0.0"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "10-211@1.0.0",
+    "_nodeVersion": "14.13.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-S0x63cz66K1lN8I5Od8QxNxvzzhZ3H7ml66SLHOrkXN8t20HRe6Yoddl4Lp1+GYH2EQ2BbXNx37MX/fN5ABPyw==",
+        "shasum": "4615bfc6ab93a44b018c544a5cf61265a3e642b5",
+        "tarball": "https://registry.npmjs.org/10-211/-/10-211-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 488,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfkDAQCRA9TVsSAnZWagAACIsP/2f3Um/Z0aeGQNfHwRc9\nspLcE1L8E/5HMHy9XUJPnigv2vwKYn+Znfet1f6BItIUCdcdwkzCGLP6Q+tM\nBQEfRzaGCaIJBwqHlfAtP2Ii9YCzd0Q3OjAKd00erRtnPFIoYSp3L1v0ov3Y\nJolPUA8kBEGuG/U1G/0GyhQ3N6mH9o5aFgdo8DwNR4ayaCM6Y11LIn/A/IYc\nBYJQlYSN0z1bniJfmjblXxCirH4g5xRE3zR3yIEvS9p5kq1GA0qk6CMujzdg\nNtglYy1uhfYrJh9ahLs+TGaIZx0EvYNfMfYYTnl0ExGr2POTA0RayouSXpch\nd4p1bXRGzVjWvp5R9Ahpv3H4kpFNGG0rJUZHUvvNkHtCugkPX5lt8BTa86mn\nsIpINbvqMTH2p9ClgHccHwBO/XrHRETjYF1uGg9iTI0nPfx3o0tA58AG5IR9\n4EHA7UauzeD8SfGwWaJLvEegtMVLBuRgXvjIkIIjxCb9IyZf7BJQB7iiNlfE\nwSxJF7zxP0KL20N5McN6/UC0VglnJ7uyYd8P8XDy4Nez1WRxg2Va/ziAXwwR\nxsC3XmiOGzqZBf0qWFR6XDfwdhi+G8n23wndvEovGDrwgS3g8p3nQyaFLPdr\ndfnJZDOrTJV3TOZlLmcW4VywQDNndfV2a/sjmPWqD4WAaE5eF/GLm4F6OxtV\n+OrW\r\n=YRZF\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDU+T0itw8zQsdh32DdeqYFII084D9I6HsIFKGPG3N9fQIgI2H6j+VZ30XmevKygWjP0LLVgKaE8kRMlx3XIoHuym0="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "zhangyusu",
+            "email": "2350588597@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "zhangyusu",
+        "email": "2350588597@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10-211_1.0.0_1603285008573_0.6958429369808332"
+    },
+    "_hasShrinkwrap": false
+}

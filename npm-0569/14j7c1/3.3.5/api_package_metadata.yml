@@ -1,0 +1,45 @@
+{
+    "name": "14j7c1",
+    "version": "3.3.5",
+    "description": "14j7c1",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "jeffharris1300"
+    },
+    "license": "ISC",
+    "_id": "14j7c1@3.3.5",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-IINPJ/Odm//klz3Po/kyvFesT+ZjCLFgI8FFEKE9x3C0RTS+93Lbb6vnhuQDXv1dbWGZZY4odzUgJi7ah72EPA==",
+        "shasum": "1f225dfe0364c2acdb85507540fa01c93c287164",
+        "tarball": "https://registry.npmjs.org/14j7c1/-/14j7c1-3.3.5.tgz",
+        "fileCount": 2,
+        "unpackedSize": 878,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAVzkNPNbuZn6G5LOgflruQVL2B0B8DxZRreCI3UWIt9AiAMig9Y3m3s3cjRbTLoN+caxyI1oG76cxDcGzw1IATF+g=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jeffharris1300",
+        "email": "jeffharris1300@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jeffharris1300",
+            "email": "jeffharris1300@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/14j7c1_3.3.5_1683448590390_0.2916883182100254"
+    },
+    "_hasShrinkwrap": false
+}

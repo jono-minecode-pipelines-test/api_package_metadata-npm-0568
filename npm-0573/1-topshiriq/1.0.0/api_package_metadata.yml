@@ -1,0 +1,48 @@
+{
+    "name": "1-topshiriq",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "express": "^4.17.1",
+        "joi": "^14.3.1"
+    },
+    "_id": "1-topshiriq@1.0.0",
+    "_nodeVersion": "12.13.0",
+    "_npmVersion": "6.12.0",
+    "dist": {
+        "integrity": "sha512-stb2HAZ1nPjorOljJ7/SjWJh5DtrCP4nnTqJB1ueP96BnAvJoQb/Cm0rlpazhEtGVfjG6bdAO60izqz+7Dld/A==",
+        "shasum": "90a17afc170168aa33f9275a85836a09b93ee0d7",
+        "tarball": "https://registry.npmjs.org/1-topshiriq/-/1-topshiriq-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 103062,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeGyvbCRA9TVsSAnZWagAAkv0P/RZxhMD955pwzWHZ+cUk\n/urK3EXM2Wj5Ri1392EXMZVY4ntjqC11VIAZD7YWINtcUX5BvErhPtAHGNdD\nUkm3nnj3djK8TAeQLdTwck2Ht0ifc16msaAUrjSuEeMx5SPL5XxNF1O0qZO1\njHnIwj/dKMAgnMXBhwwvVrqVPg0OZyggVs438FQP0W8Lx2Kk6FFvcaPfop0s\nl79d/NDf9D83SKXclsTZpo6dTp62YNZ2aOHQZevXkkZDIW7tufW/KFs8ivRF\ndXT1lrE5HviKSIKfKfd8eCvK7taRRmcW2scsxMjBBK8T7w04OYT8xEHtYSJt\nfb+IMcQyGouRX6fswTQw3cJq8OaFHQjxR1JcI6Jip7TFPVAmupljWF5bdSn5\nBXO7qUszqKv7nFrxONSeFJgQ92bYFbTtap+CAKtUjeOVxaXcBZUGvg+iNcqH\njBr+qW/NirE1hom3lnrkd5fGW/A8PnaSUYA1xsaqeMOpnWcY693PzDupL6Ec\nx/AyeE3M7P4g5J2tQfrgysbnrodexUUWQd22rCfQHTyQGkS/nLtKjxSPOUjX\nEcaXYnKX82/xwv11UDuYfutZZb3YPWt0Iw5EabirTqCZsmeVk3vUo1cC5EIE\npd5R0tthVCygpFnzqAGflM/kTY3W2dPz/tRzuqGrJOtwXBa6kseYefBBAX3g\n9uT3\r\n=0Uhc\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCVLdZtGEmdln/p7rFwkMPrpXgdEbLd1N7x0WCGaLbAVwIgNwOM/REqn4OnQVjhkQ43FZc0zIb7a75NcLUgqXEyTRo="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "fazliddinmuhitdinov",
+            "email": "fazliddin.uz@list.ru"
+        }
+    ],
+    "_npmUser": {
+        "name": "fazliddinmuhitdinov",
+        "email": "fazliddin.uz@list.ru"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-topshiriq_1.0.0_1578839002760_0.7047729149292563"
+    },
+    "_hasShrinkwrap": false
+}

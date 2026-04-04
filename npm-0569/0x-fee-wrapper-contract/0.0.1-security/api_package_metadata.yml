@@ -1,0 +1,35 @@
+{
+    "name": "0x-fee-wrapper-contract",
+    "version": "0.0.1-security",
+    "description": "security holding package",
+    "repository": "npm/security-holder",
+    "_id": "0x-fee-wrapper-contract@0.0.1-security",
+    "_integrity": "sha512-Hr7YZu6hP97sAOi/uNL2GKQq0JYrCwfnoHizFt3j0Mh5GohbuuulzVUcrmzc1m9rRxZzLMVThPp9eYd5ANZ33Q==",
+    "_resolved": "/tmp/tmp-9-mPWwcJkMHSGa",
+    "_from": "file:/tmp/tmp-9-mPWwcJkMHSGa",
+    "dist": {
+        "tarball": "https://registry.npmjs.org/0x-fee-wrapper-contract/-/0x-fee-wrapper-contract-0.0.1-security.tgz",
+        "integrity": "sha512-Hr7YZu6hP97sAOi/uNL2GKQq0JYrCwfnoHizFt3j0Mh5GohbuuulzVUcrmzc1m9rRxZzLMVThPp9eYd5ANZ33Q==",
+        "shasum": "8257aeac7db85187273fad7fbf06489ecc6f8f4b",
+        "fileCount": 2,
+        "unpackedSize": 452,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD5W6/Fh9/pDjCcmUj1zo0tnAE9T8Kzl3vetI0KgoFaLwIhAMHArfqSGS7tF5IyYEPEid3DrRCxW/Ol1rS0mHUiEFmB"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJisCF1ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpHoQ//aD8xgavSOBrL+bU3ZN5rIMa74H/JZOjxAYI2jQmNg39JQWak\r\nlCISJ2FuiCZQoUP7ajBNAVjUPtZYR0yIhsdzjdvBal6zKPSLpbSuhMQ7dTGk\r\nqd7BxCulqQCfVSJgovrfsXtz7x7oioHDS2RVxzcNKRjqoEhonv3bHmpe/hjs\r\ntdQW0FNzT2dQR98RVcsywkjxjpnsQEnqmrmnkQaKvSwfPA4X7n4BZCgWILDD\r\nFEzs/eFU8TDD8Bs9nNwJrbVw2OFSEbzE0gNDGAiPFt8sOqkczKSZ3Ux7TRNh\r\no9Q7naN7NJ77Fc+v9zuUz0Z+G8ZMyc2WEtxrUjKoNXra9nHM3uHs7P2Ska4q\r\nSRCgOeQAwCCPMEVHN0mgpdiW9kpS9MhlWJFLrEfLB3mSl8FwoHoI6HVo4uUZ\r\nRswN68kdCsyBnSpFuzUmWDrbbuodCpK/dUbxK9YvECge0VrzkjWw/YSSijYS\r\nCxWNZg2qi59NjA0PCX8ZDW14uCsdhZZVP8au6syp4gDM2El/QUdzkOylwZ+w\r\nZnTR4yZ476FQa2z15uaoBZ/2Z8F3fRHgC0uGHJcoxi5EZcS7JULZvRbt0jje\r\nm2F+7JvLwWV3s7rleNikDEoYtp+Fv1rTOpbndDm5/Z5SZ3HN8zn+NdGfjRud\r\ndTW75o4JTooMxx1uNy5HDbyl3tfcmJC2LEU=\r\n=VYVN\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "npm",
+        "email": "npm@npmjs.com"
+    },
+    "directories": {},
+    "maintainers": [],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0x-fee-wrapper-contract_0.0.1-security_1655710069744_0.7784603615806494"
+    },
+    "_hasShrinkwrap": false
+}
