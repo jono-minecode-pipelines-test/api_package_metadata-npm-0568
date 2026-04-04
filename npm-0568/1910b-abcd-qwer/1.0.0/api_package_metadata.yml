@@ -1,0 +1,45 @@
+{
+    "name": "1910b-abcd-qwer",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1910b-abcd-qwer@1.0.0",
+    "_nodeVersion": "14.15.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-vcLx9Uqcd1vZWDFXfuzZT0uQILEMegjrT+ZTUfcf1w8sSABvee/z9dnGul4Zr4hO7l8Dd4OsuMT5yXYkq6tMBw==",
+        "shasum": "231dbf367a27d4ff8e1ad0c06f03bd0e83aaa335",
+        "tarball": "https://registry.npmjs.org/1910b-abcd-qwer/-/1910b-abcd-qwer-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 241,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDGcWOnFT11l0G53UnE6kIJdESlE5avL3koaUh9Wjc1zgIhAKWryTacHCHCXLHZlynBj8Hf0+Lw4pJX2bL8W8WH6thG"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiXmPeACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrcFQ//c/atkCmrdU2/SPbXzS2ncWZ+UGL10FUQHA7DDqI/wSMAv4vk\r\nPRtFljMSufLW3U082fTqUx9trCB8UlwNSQKu5Jl9loE5XdSgirs9eX0Tibhh\r\nbc3fPuGqkvbfkMvdClUNR8ibUXi6M+4oNHlCoQwnJGAORP+WppxJORnAquVI\r\nYZbAiQzotFnWA5Z/b4zC657V4Lgdml3a57XVSn9LQFjxa6xRmFhViC16cQ3J\r\noh7L6Pco4/KYI1ba5HnZRvqQJ/yrMRnUDVJLRLAqdsywjXdUQknjuGnDOZAU\r\nsYQoXREMlNmQ/VpTzSBdhrDwoT/TpfToXgkgZjKkeJ6x05fDOuMAsbkbR+kB\r\ntXULLvbULapiUmbMctFP/pI4svyIeo6bCU7xCOao5s0GSjALw2YM1Zn47oyC\r\n4HvvfsnVC+sk47WFFNbWNJprBUCCljpDMWjzG++ObW//mmhVQjW7PmR7GUiX\r\nK7Ngm5lJ6i0iZNchR3SIG4wMriqQjCh9NY8lCMruP3I2yQq2KYvUWn5aAY27\r\nkLgUE+1Vig/gGYaEfi2RdkRQbP9XlcLh5qKbHG103ycewAONIlI2ShiLMrBk\r\nqcrhEGT6+I/9gX/1B5ijVM7Fzo5ZRlG4HZ1igagcqsyPu4T7NRcOL4VOsh0e\r\noM62+wlppKXd5StFci+8Vx+6hnZObCRwrgg=\r\n=9mRB\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "cszsztms",
+        "email": "635573357@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "cszsztms",
+            "email": "635573357@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1910b-abcd-qwer_1.0.0_1650353118604_0.25034381009648055"
+    },
+    "_hasShrinkwrap": false
+}

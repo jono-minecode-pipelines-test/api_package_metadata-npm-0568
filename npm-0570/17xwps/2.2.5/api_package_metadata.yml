@@ -1,0 +1,45 @@
+{
+    "name": "17xwps",
+    "version": "2.2.5",
+    "description": "17xwps",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "christopherwright36xw"
+    },
+    "license": "ISC",
+    "_id": "17xwps@2.2.5",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-cwRgoRu6jpGdMeMpadbn36tNM4E42Og+NVtiIWF3yzRgnO1kUZ97ehqtoW3os/sTs/HIf3nd2oKRvDk5VMws5Q==",
+        "shasum": "a9caf8bf2b2f663336c702a879dedc2362350fad",
+        "tarball": "https://registry.npmjs.org/17xwps/-/17xwps-2.2.5.tgz",
+        "fileCount": 2,
+        "unpackedSize": 906,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCPy7mVi7zfVXGihf/UGII8l8LFJMGNNwm2LPHU9do8iQIhAORG8ZBtpDq7hqNA/5CPUvkqdZF2KTCsgvZuvJAHsjiu"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "christopherwright36xw",
+        "email": "christopherwright36xw@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "christopherwright36xw",
+            "email": "christopherwright36xw@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/17xwps_2.2.5_1683373129793_0.7074524728381841"
+    },
+    "_hasShrinkwrap": false
+}

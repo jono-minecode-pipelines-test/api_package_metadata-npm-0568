@@ -1,0 +1,49 @@
+{
+    "name": "1basics",
+    "version": "1.0.1",
+    "description": "Testing NPM",
+    "main": "HelloWorld.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Piyush"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "jquery": "^3.6.0"
+    },
+    "_id": "1basics@1.0.1",
+    "_nodeVersion": "14.8.0",
+    "_npmVersion": "6.14.7",
+    "dist": {
+        "integrity": "sha512-a/zX0X9uyTdSPYWtF6u8fRSc+MkepriUDdSWu18SAArURg+mtzF/vFcHxezqu/Dak2ISqPWPkYwQFwe4sVQi0A==",
+        "shasum": "9dca85de3219ddaea58ca8df3a6c4e8809f15d6d",
+        "tarball": "https://registry.npmjs.org/1basics/-/1basics-1.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 2102,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJg9lDkCRA9TVsSAnZWagAA3ToP/2CUZHPksqU7pqzxGO0s\nZF+XQ+P2bD9jbwDaVGpflwxCcCYKe4wG31KPwXH6lbZoNSxqcm0SD0Aj0LMZ\noGHDDF6EKGX/T682s64hFekLExYYUw/mwdhVkpk8jfXojAjXpqo014EEBIEa\nIGSj8HSAGg+Ix0hWQbcigzpn+G95pXOGSO/4PBtY4DiRCucMeiSic8aHDW+k\nuus3FXe2Px7fjV+LtqEyoUDWE32nle9VlmvkaB0ip8lvF0t5HrfwXa3OgoCp\nxMLSQPIj8cbTy9vD/BuCMLG0fUGNoQim+DKFJxqQj5YwgSC3+co3Xg/Pxlr5\nbSACpKL2aQlWeVtqPcKuT2SCFrFdKfpMrhYZIF/sn//d38prCbDVu8ZIeKFr\nXTUHS2iWclUILvKTc+JY1fz9QJgQ/nc+JD1lGsTjOEKaZOOU88cx7S+sru1V\ne5wnvrijIcZMxJtBN2skgfnTT0BrMcZmBnlAIqBDIBwsFA+LYzajM2zP1QkH\nxGWfJNfHMUrzWMNlnz8TZLOY94MNGk5wUwBvlOeTDpRVnS5cNPlAGSX5s+fM\nkixf0eBO5oAXql7/v3FwDrKFRuuQMxpxkQ4gRDjdkgL55tYQoRkih3kApfMW\n7mCdFWmZPL3xlERfRTFb6sQtth6jzY+FiEXiVnJ234lcbMq9l/bffvUvRUUq\nu10N\r\n=DFlw\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHMxRg5I9ebYwHHdxBg2nA8cc0zK+aAsdZnVBR0m2PMqAiBPt3IUJbqdmbcQJuGDczwP6T9Jk5+j37fwV1NkjREM/A=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "propiyushprj98",
+        "email": "p_jindal@ymail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "propiyushprj98",
+            "email": "p_jindal@ymail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1basics_1.0.1_1626755299981_0.8314276367535058"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,46 @@
+{
+    "name": "1808-modules",
+    "version": "1.0.0",
+    "description": "\u8fd9\u662f\u7b2c\u4e00\u6b21\u4e0a\u4f20\u81ea\u5df1\u7684\u5305",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Yq1223"
+    },
+    "license": "ISC",
+    "_id": "1808-modules@1.0.0",
+    "_npmVersion": "5.5.1",
+    "_nodeVersion": "8.9.1",
+    "_npmUser": {
+        "name": "yanyan1223",
+        "email": "1137846793@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-M7Kk0gpJw0EP/+KxXSios51dfjuivIRMI2mIWJChPklCHnmv06vUqWjo439j91eLI/CmBqoet0LbW37XlhpUbw==",
+        "shasum": "5c3e194206b1687cc98beeb18e82f847533c3ddf",
+        "tarball": "https://registry.npmjs.org/1808-modules/-/1808-modules-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 313,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJb3R2pCRA9TVsSAnZWagAARt8P/itTei6GVaCHwcOTN61o\nrQVhmPltYJbomCMTOuLTHmLem5ouddAQ+g3xRqr/tHsD+Jb0SOQ3EZJdG/vl\n4clTZPCD1FA82mWeiSLg84gg/VYHxjFbdf8QhmYOSlKPET3KdfBfOjz9XDH6\nsoTs0Gbg/9T+hx2b8kPB4xt/y6WHOQIBzlLg5l5ucxcsjfY77nqyMp4giBwE\nGWN7Tr2mK5yLJS8gdovSj1EqaFm67ZA5PjyeQ8Kit+rq0v4YIinlJUAwRJiy\ns9adBc1UOa3UC0zmNlYOcRt/2ZNRexoQJTYtzwjDtKOPJythslHOWFqtY/In\nYX6F3PqU1dPi9ojGSwNIOOZyUTWPfdSpVsugVzLLUKUOL9GfriswYP5QTuCf\nRpoqKrEmZ7rQ1VGHezTQvzX5358J7q17OQRsr7diRSSBAKLNjmo7tE70h5BG\ncNnPHyZhkIXyo+gLSoCNABvfKQ59Se+k5CvxhDFnh4K5syrOLSty8GsA4j3C\nG4J00aqxyTm4K0K08s/gaZH8XtDfzN9HCHP9PjWzIQK03owmNh1cLQWahLjL\ni9uZ+PdYkUUFrRct3Ggh4IVnmL4PxLUCETFd0slIDqyRSPvwLCQCdiD9IKw1\nE8xz747ehkGgaO2nMIQgTGrzrarmTnhaPUh94dFNzD6BHpuf/H2eSvCwyQ80\nCdNU\r\n=Etjy\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDNMXWNWKalocs1rTrJvO8olX826Wz9lYSbfk5Jfpa2HAiEApSb3b8gMqLplNa+p0+yz1klIBd7tuFlyQ6TzatILqng="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "yanyan1223",
+            "email": "1137846793@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1808-modules_1.0.0_1541217704969_0.370281924412708"
+    },
+    "_hasShrinkwrap": false
+}

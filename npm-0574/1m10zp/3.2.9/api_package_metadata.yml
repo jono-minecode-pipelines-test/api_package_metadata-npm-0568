@@ -1,0 +1,45 @@
+{
+    "name": "1m10zp",
+    "version": "3.2.9",
+    "description": "1m10zp",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "johnwhite76sa"
+    },
+    "license": "ISC",
+    "_id": "1m10zp@3.2.9",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-dNoMhNmXTrkvvD9OomTqRgzgKnepKPd/JVilq52GfwqNV5qq4bYRU4DO6oDQ3QUcOhAo+0E9nbfdmGchyXzkIg==",
+        "shasum": "4db1e0e48ba5e7a750c76f7e247aa623d0db6488",
+        "tarball": "https://registry.npmjs.org/1m10zp/-/1m10zp-3.2.9.tgz",
+        "fileCount": 2,
+        "unpackedSize": 720,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGfKXFXIXMg7YWZzyNFjvcvAl4C+Mz55IXGGL6/lWffRAiAxk/TBxuvAeCFlYs5xtX7emNzWh5GTadI25YRPERwAlQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "johnwhite76sa",
+        "email": "johnwhite76sa@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "johnwhite76sa",
+            "email": "johnwhite76sa@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1m10zp_3.2.9_1683379495887_0.3742945151282633"
+    },
+    "_hasShrinkwrap": false
+}

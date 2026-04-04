@@ -1,0 +1,49 @@
+{
+    "name": "1802a",
+    "version": "0.0.1",
+    "description": "'\u8fd9\u662f\u4e00\u4e2a\u6d4b\u8bd5\u5305\uff0c\u5343\u4e07\u4e0d\u8981\u4e0b'",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "hlleo"
+    ],
+    "author": {
+        "name": "tx"
+    },
+    "license": "ISC",
+    "_id": "1802a@0.0.1",
+    "_npmVersion": "6.1.0",
+    "_nodeVersion": "10.5.0",
+    "_npmUser": {
+        "name": "tianxing",
+        "email": "282799389@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-PyhP+rI1v61xVOiuAjlJGdJmC7NiHKT1zna4OoHQTcRzqOsek16F7jiDDv/Swki8MIoxR/KduOvJqULCWsozfw==",
+        "shasum": "de66ace1e19746efa2de686004c6facf8d1f090b",
+        "tarball": "https://registry.npmjs.org/1802a/-/1802a-0.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 655,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbXm3mCRA9TVsSAnZWagAAqk0P/17FCuHpInvUvX8zZYtL\n3SdLdc2LUz0+FoShjF3ppk+dBGKp0pm72BsRd7w7jlZmcBl8EO84nnrY3i+G\nGqh4Ch9mc3uAFqITweUDgd81enpMvB7pXClXq1IBeTFxqGChCDGzL0+dyZln\nfBnKVjp9B+sgo3bJK8OM1yNNT6aglERccsZcaR5BegZqTJ0Ql9iSzDswUR/n\nuJV8skdgMmdV9u7gu4Qq/zvzuH99aW0ceLqCp/3tTxVxfq8uwzWqqfNK3kxn\nSwkHg5xCAcFNHoar7XC+fKuH/gP2WnTHz+oqCB15Iz7KCV06mYGCt8JVSQGu\nvbRbRLCvIFAleL/rqyDBNizBq5qt5ConBxfx2DHlQGrE9vyfszPXJJIFM5fJ\nYd4kS3RwLB9DBj3V4DtvMwA2Fgccux97KQgpk4GBq6hxWH2cknXN1MmDghZF\nn9Wqj7gRrF6xeX/yuxYP4GOjCS/5KYwm+XWC+Vq7XHjTyqTPqgnkt963guzD\nYpDIs2V+PjtHbiccEkQsoH1qf4ZZhMSmSopun/2jawi8U73owFSlkwwue1ui\nCrBe51OEOiXDQ/l7929oJWEGnfBIatoWtJjoiL2fw4kSpBDrl4AdLEn/rQx5\nT8rikzrTkwnC1zWs+JUZQPb0Hwq/C+Q2Jub0dmX6qWbyMGd/W8sIgVKdLMeC\nR4yP\r\n=5CF1\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD9fqdROKOKTwLiiBySI1+KZ7vqjlk9haMuMr6wkmaDLwIgETbQiOqLTgAIHH28DcLabpmJF0xmE18iFi5qB95Bvdk="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "tianxing",
+            "email": "282799389@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1802a_0.0.1_1532915173949_0.6320669572877693"
+    },
+    "_hasShrinkwrap": false
+}

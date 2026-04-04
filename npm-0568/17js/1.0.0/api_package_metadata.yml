@@ -1,0 +1,58 @@
+{
+    "name": "17js",
+    "version": "1.0.0",
+    "main": "dist/17js.js",
+    "scripts": {
+        "prepack": "npm run build",
+        "build": "rollup -c",
+        "lint": "eslint src",
+        "lint:fix": "eslint src --fix",
+        "test": "vitest",
+        "test:run": "vitest run"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "17js framework",
+    "devDependencies": {
+        "eslint": "^9.20.1",
+        "globals": "^15.15.0",
+        "jsdom": "^26.0.0",
+        "rollup": "^4.34.7",
+        "rollup-plugin-cleanup": "^3.2.1",
+        "rollup-plugin-filesize": "^10.0.0",
+        "vitest": "^3.0.5"
+    },
+    "_id": "17js@1.0.0",
+    "_nodeVersion": "22.2.0",
+    "_npmVersion": "10.7.0",
+    "dist": {
+        "integrity": "sha512-1EZkyJHAH665cRbs6qfRTLS6yBMOJSejGrDTes4SI/knFAM05mIF7/sCWhnXyo/I80+U0YsWEvisnHnFIMKSgg==",
+        "shasum": "ccff592451f729e4024bad8f3cabf3dedfb1fbb3",
+        "tarball": "https://registry.npmjs.org/17js/-/17js-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 733,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIAmRz42g7SKOOeDQzFkFcl8zbUWXCOKxpmFel1oXYnm0AiBxosbXNeIFqlUDukjSenjUM/bp9Ng3Nui8/F2chfKXpg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "module17",
+        "email": "dk@module17.xyz"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "module17",
+            "email": "dk@module17.xyz"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/17js_1.0.0_1739707751537_0.7126581888808305"
+    },
+    "_hasShrinkwrap": false
+}

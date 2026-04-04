@@ -1,0 +1,44 @@
+{
+    "name": "1810bsaz",
+    "version": "1.0.0",
+    "main": "aaa.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "1810bsaz@1.0.0",
+    "_nodeVersion": "14.15.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-ykFcbp3b0ZiSFjqXGFS3XEMW0YxUMfC1GL2BBAV6XxWMEsWHEzZOyMwWFqmRE7R6jdGde42s1Xo/gqNjQr3S2A==",
+        "shasum": "155629ca5fc500a135a17f94dbca0b5299261a91",
+        "tarball": "https://registry.npmjs.org/1810bsaz/-/1810bsaz-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 232,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf3XlQCRA9TVsSAnZWagAAP0UP/RV72jjV8VIu8NFHsunU\ngjM7UEVbkv7rJYp8hOCTud9XcCqVWVbxs/iN3HMtHuyrMMDBO/v1KNCvPJv/\nG4zIQkWeIbjWeLVs1yu2E/hs1JCQpXovwgn6Lq1u9JHZtBgnn6BwWaczMJkx\nm/A8QOeABlRxPC/I/A+EF1uXpNG6Kw75rPON3AuFforFaDRAkv4rILR2YiOx\nxcmCiTbfaOfQNbHYVJNZ9UdLVSWaeNMTs9IBTMlCmf8F05LYFNiQqBzB/WwU\n3OFSuY+WrsWUKTZo6x2VHUjC20+ifUmbYLrRU5+oFNxLO+NZOGw5Fwa3/imG\n72yyydv1LBllrP/n7CsOstZVsIsbHNQlxbLXqcIpH2cwm5pdzO1Rl57H79Ry\np+KZGQBhdJ9ho1rK/senQMoMB6LUFpvN2vXqlFzwsCmqcf/ZU+8EAZvBmuuH\nSESTje9iE3Sn3I6lI/Tv1X20wdmKx3O1LC6Gyyx9CAjNFT6EzHuMw7emEtKA\n2Ad3GNcKOOA5N7u0qr01Oxj90QjQIkngdmtzHpDeNetSNxVtGfvBSdZz0cjo\nFtOrER3wMnpOWorNnZAtusN95cSQM6pRkqe9WiXbPBh+cr0z7YPLco7YIBhQ\nzcgmy/IyVWdYxnCx8nUissl+YYfnXhq2bzNnTq0fxj6H+buu+x4Fnm4ButGr\nXQhe\r\n=B2z/\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAnvJssNHwsKA6pQsR+bAd8jhHQA9CW3tl82SJUJQ7CAAiEAvPtnSRASb8UlDBbhJOMKGVJu0UAj0MWgejFlX0aFL+o="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "anzheng1115",
+        "email": "1499735794@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "anzheng1115",
+            "email": "1499735794@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1810bsaz_1.0.0_1608350032028_0.7242307948505653"
+    },
+    "_hasShrinkwrap": false
+}
