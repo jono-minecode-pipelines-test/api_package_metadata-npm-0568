@@ -1,0 +1,48 @@
+{
+    "name": "160619",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "webpack": "^1.13.1"
+    },
+    "dependencies": {
+        "jquery": "^1.9.1"
+    },
+    "keywords": [],
+    "description": "",
+    "_id": "160619@1.0.0",
+    "_shasum": "89ee99f790905699d74cf13fab4b7979f269ea34",
+    "_from": ".",
+    "_npmVersion": "2.15.5",
+    "_nodeVersion": "4.4.5",
+    "_npmUser": {
+        "name": "guoshuang",
+        "email": "53076157@qq.com"
+    },
+    "dist": {
+        "shasum": "89ee99f790905699d74cf13fab4b7979f269ea34",
+        "tarball": "https://registry.npmjs.org/160619/-/160619-1.0.0.tgz",
+        "integrity": "sha512-a+eF5cIzqA28hpuRZgNEeBZJ34WNGMLAvQh+Z31Smj7UhR/IOHcHU8LHfUYVXUHowjXlVCL0yMgilIzR0jbjbA==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGNTvn8AQLfKRlUPl3R784HVyvaGMVU07b0rZmuPRu5OAiEAnJt96p02PrqrmTNFraZZVhE20wKRVHmdemN2vdEjTc4="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "guoshuang",
+            "email": "53076157@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/160619-1.0.0.tgz_1466308956455_0.9363610562868416"
+    }
+}
