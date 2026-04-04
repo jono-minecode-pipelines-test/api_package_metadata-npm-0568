@@ -1,0 +1,48 @@
+{
+    "name": "03-custom-wl",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-custom-wl@1.0.0",
+    "_nodeVersion": "16.16.0",
+    "_npmVersion": "8.11.0",
+    "dist": {
+        "integrity": "sha512-gRAPK4WUPeWxBetDQ9ehfk5FO3XiqO1COtLs3nve3ulnRO8l1gufQoLqtLmw/dzbpyRuvHUmvjSfdTqqhmiVgQ==",
+        "shasum": "3bd345a599b29e9f034b8b4b427abe5c9143c95a",
+        "tarball": "https://registry.npmjs.org/03-custom-wl/-/03-custom-wl-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 364,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC5V+4q5gUYp/rNWFeuxEjUpJEpY+nhDFngIry9iSFQigIhAIhtGxmHp36q9I8n6yaf1VuXXvtbmQA/V8dHj4wOPdGC"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJi3RuSACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqypA/9GKVDE01cD7DNSrCnm9/yOi2evVcfEMP6vDYfa1h4TrZe2enT\r\nrQagvohHkejKTTtf/Jzy/ZiWgHqTvVsne9ORhwXUDb9ebuhw4Ivu7kBzEKoR\r\nRwF9xIuM4epVk8dAxY7+QRvkvJCSqdwlEDsZV/j6cqV3g4f4hbIrQBj2l6ic\r\nqZUUfRMmvFZE7e2x1Sfr0yUaRjuLCEm6Sptu+g3BqUaBm7OVhXddz4Uk8fvo\r\nnWA1uf5RqbWWwWCQltU14La/+uVig1Gth0itIdL9FTxELKTtllT83Y127Sbq\r\ngZnOA7rFgd+XvvWNkDvxJ3hRGy0zcDSGEV5owTWyc1oS/5nGgMZXQo3H87Wd\r\n6JHvFGsGIYu4MS/zIE4ItNCY53zosC9vRZxIHCahNW62Fyc6qinvDqeHbd0b\r\nxOCPlxV55lYgUXiJFwrLu4wq1u9veqX795dp2oNhhNi2uqG5UUvfWcmwwakA\r\nu8TNIXdX8+j4VWDLUftXRvpLF7F4QTJsvWDqYL/+MBmGP6h26GYOOu0zRYfS\r\nEytpPGALFyBe5Ih7G4kjgX7kiMAN/AqO/zbBr0wG2Fl913bEg4HoCBtIU9m4\r\ncX+it9fq6dTJyapn54Ux/bB9snE0wgqN9heQnrHV2bRdYJ+nUGDyMa4SqgWT\r\noZVryVj3YaGezmMawtikqHJXBEB/supnt+U=\r\n=hAud\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "blue_wave",
+        "email": "578422379@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "blue_wave",
+            "email": "578422379@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-custom-wl_1.0.0_1658657682742_0.6231453536873204"
+    },
+    "_hasShrinkwrap": false
+}

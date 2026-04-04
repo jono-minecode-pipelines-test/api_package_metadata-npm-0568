@@ -1,0 +1,54 @@
+{
+    "name": "02-qhlashleycalc",
+    "version": "1.0.2",
+    "description": "\"\u8fd9\u662f\u4e00\u4e2aniubility\u8ba1\u7b97\u5668\"",
+    "main": "./lib/add.js",
+    "directories": {
+        "lib": "lib"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "\"\u725b\u903c",
+        "\u70b8\u5929\u5c4c",
+        "\u8ba1\u7b97\u673a",
+        "qhl\""
+    ],
+    "author": {
+        "name": "\"qhl\""
+    },
+    "license": "MIT",
+    "_id": "02-qhlashleycalc@1.0.2",
+    "_npmVersion": "6.2.0",
+    "_nodeVersion": "10.8.0",
+    "_npmUser": {
+        "name": "ashleyqhl",
+        "email": "qin285221980@163.com"
+    },
+    "dist": {
+        "integrity": "sha512-WM3q+ylNruAuPpItkuhforYUEYeTX0q8b3Iwt9Y7DfpjJkbjHXyK2Rp76DJPVfmUmawP6PANTHWXSQD0mkar/A==",
+        "shasum": "370b2e05210dfd712c1e33a64388e57013d94057",
+        "tarball": "https://registry.npmjs.org/02-qhlashleycalc/-/02-qhlashleycalc-1.0.2.tgz",
+        "fileCount": 3,
+        "unpackedSize": 653,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbyI/sCRA9TVsSAnZWagAAP6YP/0banv8xP9w1sh68UFcS\n/BzdvKJklxiIlSnXzu9D2seB+IfdJuD1FKnxbb00z+naAQACA5MgRnipwQ7u\ng4i9NIeTUoLqyToVEuceESkzB53zuVmj8Lo8GpupiY4oONVSHDuPYdgyHGbB\naPycm9/Aa11usx/zp7lRMBDJFq7vvrypraK1vEKMm6o7tuF8UvOrwooG5uLJ\n6acoZNijbYcTuMowLmTvySDLz0vrzs5QCSDbtdVqMXgKHLWfiAsz/ftisNmh\npDZyr9TzRdBtKMaHVWfLM1psAp4CUqsbMeO+042aKRkgHu7r8jbUsKCX7+w8\nmmRDD2sbJf8XzGdBNvNA1dER1XsdfH3AoNJcis661L5QYXWMB2CSShb0mNkJ\ncSoVFPBK+zuqdGpoSgMotoPSLY0AADLgWKn5sKC/ihjq+90wBAsW0TvSIthO\nidQLekipcvFyMSKVAJtOkLdQMu72bGS20t1TZxfJLCKCzLQ05KzYjHZKGDT3\nqyrcu2aiqesfYrA2G2RtL1HBiWJ5D9rbxNYDkfRJlbveasQL2/w701lobHyp\n09Xs1bydc1G2MUqWaUVI2yYn35TqgoeCdQdp3DGN8NrPkKtAlUXc29ytBVGR\nv5WyIcVcTHEhxUD0OYfVo/Faz+JHSxQC5JlwHCvszjtNcHf1AM4cQwpHTGyy\nm70j\r\n=wsE9\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGqso56MylFiwvo+mkjMdTLjnbHYVwfO6jgngTl/drjkAiBDNf4Mk/vqpia6Y8M1nx+CpQ4t5mTlB0+opbL7K9+OXA=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "ashleyqhl",
+            "email": "qin285221980@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02-qhlashleycalc_1.0.2_1539870699930_0.5346779536766297"
+    },
+    "_hasShrinkwrap": false
+}

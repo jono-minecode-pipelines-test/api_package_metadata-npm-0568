@@ -1,0 +1,54 @@
+{
+    "name": "03-muskan-atm-machine",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "03-muskan-atm-machine": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/jquery": "^3.5.29"
+    },
+    "_id": "03-muskan-atm-machine@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-Mj4tKw8x8I8JvnhFC0HJVezgE5ZCdM7PtIXYbb7kNdEYvHaM9NLiBxiP5LHDOewcSmRAXvLcpg1f2Rr7VEtFeQ==",
+        "shasum": "b0eaa60ba5a2ee9964d88f4e3dd8ad4facf95dd2",
+        "tarball": "https://registry.npmjs.org/03-muskan-atm-machine/-/03-muskan-atm-machine-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15611,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIBZN1sIVXj9lvEJVs56zJFjOc3E+40VtNnTJjUvq5jiRAiEA8zdt0dTC7Zi07mx0kjeD7KJ+b3Xz1PMsFJZyPcuM3fI="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "muskan_nisar",
+        "email": "nisarmuskan14@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "muskan_nisar",
+            "email": "nisarmuskan14@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-muskan-atm-machine_1.0.0_1717436421050_0.8461412561803296"
+    },
+    "_hasShrinkwrap": false
+}

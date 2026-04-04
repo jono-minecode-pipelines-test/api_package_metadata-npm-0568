@@ -1,0 +1,55 @@
+{
+    "name": "01-tableprinting",
+    "version": "1.0.2",
+    "description": "This is Table Printing CLI Project 1, user can enter any number table with be printed to that number entry point: (index.js) table.js",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "01-tableprinting": "table.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "\"Muniba Javaid\","
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "01-tableprinting@1.0.2",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-mxIJIC2Pksmr5LYQhBJjjnCOgf10x4jprqxTNrJa2hu80ZVpVYTxbbzrS/LCiGIp3tkY/ahBanCtVPCgoy9oOA==",
+        "shasum": "e108e784b06f55edb500360405879a9d42e85697",
+        "tarball": "https://registry.npmjs.org/01-tableprinting/-/01-tableprinting-1.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14905,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHVnzIn2NBLx7b5iGNHuyvB75xj49KYnRbDuyIUZSlCPAiEA/dxlRWUzn8+9egZAegrm5mcpU6TyIzQFuqLCk3x1KUQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "muniba-06",
+        "email": "munibajavaid17@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "muniba-06",
+            "email": "munibajavaid17@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01-tableprinting_1.0.2_1716115954289_0.1868106804975036"
+    },
+    "_hasShrinkwrap": false
+}

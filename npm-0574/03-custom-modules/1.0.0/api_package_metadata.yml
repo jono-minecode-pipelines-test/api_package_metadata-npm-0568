@@ -1,0 +1,48 @@
+{
+    "name": "03-custom-modules",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "loadsh": "0.0.4"
+    },
+    "_id": "03-custom-modules@1.0.0",
+    "_nodeVersion": "14.15.4",
+    "_npmVersion": "6.14.10",
+    "dist": {
+        "integrity": "sha512-Ei8ieLcwd+QDHeSG5EhukBo2ELRjvixaTsmIwx4H8B8AGL1U+EzRjE5XNaWTieVEBNR0edTuceTrubvhNuUL1Q==",
+        "shasum": "feadb9b5dc00bf87b6ad3972aea504abf98085ce",
+        "tarball": "https://registry.npmjs.org/03-custom-modules/-/03-custom-modules-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 664,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgH8NoCRA9TVsSAnZWagAAUUEP/0DpMR2l+BQHYNbbOIL1\nOThefkPKXKPvf4h/nzyqX9+zYODAWB5xMX6DEO01Ra8lI2p9MrUFu2MDytsj\nU2dEF3fwYnEhVar+oHCSBmV1ONrr8A1qqcoYfzkhwQBontg7a/kci3TUYAk9\nUuaUvkR/LrD8JSzHeTYAGeYIO6n795nzjtA1yM76SwR7KQtwQPAigyMauLAz\n2EkmlH5Y+BZBtatSBoaBPQmk2lKbxHyXlC4lVGeuqKrhTbxmkdD0bw7GU6Zm\nhSatU6QU1Yr/Ysy0Iy6oPO22cGQ6J3cuxP9jl9h3H7sTe/NzoKQQ6Osc1ePY\nhUAsya/q2XSgJTYXzuG9xKjfYojAihLzD+cZv7RGTCrqIlNJLmxALcufWjnV\nR93hx8BBoBBQ8UzhxYBDt7HOX6AwEC2RUUKzyulDB2VuVnrCOiimXdnSvLOF\nvPm0v2yt84/GbekNJLc/crhgNyGMDd8UzUT88F1JR6bFZQTCrxltSNIsiMGn\nicQNo8XG5aYKkG8EZ1SjzDrM6HSvfYvjtbFqjwSeZoI7q44eHmlRiSUC3HvW\n8xLi6BV/sd1amMZZKufV+YeAk/GhKwbxlhGlIJ9ASurmVcrn9BXUCKfHgmef\n23fOekjr1T2q41FHFcZPgHhZZoNHwH+n2k2Ps4fu8tcYzYmUfa0m3LT27cRh\nHSYV\r\n=Q6+n\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCnqF69+qVNfRV37uz9oOxusHdN2/h5lb8EJOhEIuuyRwIgAzi0gideQ6QCA/7JTw6fE9naJD7X6ufAyMW37uMavAM="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "learn_gsh",
+        "email": "shunhu_gong@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "learn_gsh",
+            "email": "shunhu_gong@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-custom-modules_1.0.0_1612694375904_0.2846552475776678"
+    },
+    "_hasShrinkwrap": false
+}
