@@ -1,0 +1,45 @@
+{
+    "name": "0b8r0u",
+    "version": "1.1.2",
+    "description": "0b8r0u",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "thomasallen20uc"
+    },
+    "license": "ISC",
+    "_id": "0b8r0u@1.1.2",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-fDowm0t71Wg9hNt2gOisgpCcgYuktAP/MSqvW3RrLdR7gLrpiQGtEAqUiHq8LbBxOWiBEZzgMAN/r1ANC3NE6g==",
+        "shasum": "5470cb922b21b572d8de1afdebdcf5bd1ad82a15",
+        "tarball": "https://registry.npmjs.org/0b8r0u/-/0b8r0u-1.1.2.tgz",
+        "fileCount": 2,
+        "unpackedSize": 769,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDEkqNFTuU7zKWkJbYtRv4BdnWV7MJICc8pTGJLjx8j5AIgRHlCym+lrUN15J3tKcfg00uBmQdOURy7zAu21aNuPag="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "thomasallen20uc",
+        "email": "thomasallen20uc@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "thomasallen20uc",
+            "email": "thomasallen20uc@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0b8r0u_1.1.2_1683474698844_0.8325171612557933"
+    },
+    "_hasShrinkwrap": false
+}

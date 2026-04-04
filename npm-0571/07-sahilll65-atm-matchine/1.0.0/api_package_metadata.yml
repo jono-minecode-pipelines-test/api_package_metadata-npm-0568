@@ -1,0 +1,55 @@
+{
+    "name": "07-sahilll65-atm-matchine",
+    "version": "1.0.0",
+    "description": "This project is based on  ATM Matchine transactions",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "07-sahilll65-atm-matchine": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Sahil"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.23"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "07-sahilll65-atm-matchine@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-+KN1Sil+fWI2TCYk4zRCRJxkw3u9uICP8Z2/kI3MyXFw98hNtREXgM9IKLz4hbFCjbluQM8NjoENi+GDt5kR+A==",
+        "shasum": "221836a74f4c91829a8fdcddb9327edcf6d86a87",
+        "tarball": "https://registry.npmjs.org/07-sahilll65-atm-matchine/-/07-sahilll65-atm-matchine-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 17464,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAJvnGgzhUmvbwInTQaevi9CpYH63akzt9UM/RdeoCDDAiB4AFOvydqh2HS54TC1JKkyrbOfOfD0bjIGX/fXgHWy+A=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sahilnenwani23",
+        "email": "sahilnenwani01@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sahilnenwani23",
+            "email": "sahilnenwani01@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/07-sahilll65-atm-matchine_1.0.0_1717408248810_0.23668858082237176"
+    },
+    "_hasShrinkwrap": false
+}
