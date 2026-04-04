@@ -1,0 +1,53 @@
+{
+    "name": "03_feng_utils",
+    "version": "1.1.0",
+    "description": "a javascript utils",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "feng",
+        "format"
+    ],
+    "author": {
+        "name": "feng"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "03_feng_utils": "^1.0.0"
+    },
+    "_id": "03_feng_utils@1.1.0",
+    "_nodeVersion": "19.8.1",
+    "_npmVersion": "9.5.1",
+    "dist": {
+        "integrity": "sha512-691t1nXLj0P8GKyiWsA9px0kcCfAXzqL2NSrrRXfOQmoZG/3wDGaDd9fN/rTDGF1K3iGjN87YDaeCMeKj3wUzQ==",
+        "shasum": "0025893a8c24cd15484befca415e1a0125d31c6c",
+        "tarball": "https://registry.npmjs.org/03_feng_utils/-/03_feng_utils-1.1.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 683,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHoO7T4YAyxuCX6qGThA6VfNptsvp3+RqYGfVHqih/ckAiEAy/JxW5HcIRgWFtzbKeBTrrRQ6gY031twUIHQxBH4epI="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkORvaACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmp0NQ/8CEjKOOpg46HuNBoQck+z9e8sotL+wXuCs53YnRwKhDQlWsXL\r\ngwBs9TmXi5nfb2ijRXd3YN4omNbeep4/N+GTemfqlyW2Z29EYsQ/bIME7Jqu\r\nFD/pS06flbDcMGY/amiu4qEPD1rwzSNzpPc6BPJLVL1L85cNyyZFv29MAnUY\r\nCbzikFjaq+sc1hBxngdija87hec6fUGQkd+3FkZ41TCPBUxozaAmyq6dyXpg\r\nRe7RzEkiOYUsY3hBNJW2qDQSAUeQEtHHDQtRxT02upzocYXD8KFSrBmTBzqS\r\n5X8+g1ttKcwVRMgX2/ir3THRhrgZLfSraa8ZdVVvTLEyZsfmmAX0hAHIcqpx\r\nR9Vkzx4iV7694CXEkN6Q+jQXRnl/EPiUe4u70gBnQ7JUMsFwJQoa2Mc7UP0H\r\nT4R+Do3/nRDLNTqfrFnkznqGJUpOV19tKVODDaVO2aPoAZ4GMacn0O1oiPPQ\r\n8ut7Ch7DipDiO3REyyLF4YPNvkRJAw0diyVl43ML3RJWqvFD1sFblT7MEZLU\r\nlJCuObVkxK5tYKWzAewM76AQjUoy+FqgwCMIFW9dYZCNzgtNCz1s3SZGgR6k\r\nRIcNqAyAl89zUuujq5/kACJtKVRIap4Lwj1vIVicLcQSLuxoh6OXYM6cPHsC\r\nYhtXoIXLY5Enhs0R7+NdoirqhWHQkdLMrO4=\r\n=1Dsk\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "niweifeng",
+        "email": "851915148@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "niweifeng",
+            "email": "851915148@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03_feng_utils_1.1.0_1681464282368_0.5975894070001717"
+    },
+    "_hasShrinkwrap": false
+}

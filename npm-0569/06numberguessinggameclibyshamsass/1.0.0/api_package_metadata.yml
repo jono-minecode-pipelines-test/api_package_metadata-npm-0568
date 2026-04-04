@@ -1,0 +1,53 @@
+{
+    "name": "06numberguessinggameclibyshamsass",
+    "version": "1.0.0",
+    "main": "main.js",
+    "bin": {
+        "06numberguessinggameclibyshamsass": "main.js"
+    },
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.23"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "06numberguessinggameclibyshamsass@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-JlZixNwnKkhurmXaf5Ju7LD4iFvkF2OkTyqJWWUfXk1vCgBvHjSZkLyNW+145rYT7omm/lhpkPtJ5t3GNvL9Yg==",
+        "shasum": "946fd2defe2a508978bcf35df153d9dcd407af1f",
+        "tarball": "https://registry.npmjs.org/06numberguessinggameclibyshamsass/-/06numberguessinggameclibyshamsass-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15075,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDy/rKQiIUj45XHPyn6Piv9Bi7+vZ2UjsBJQYucJ12YjAIgf9ILN9k3rXtz8g4lTR+VUoW/EmQwy9e8tKhWv/LpZxI="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "shamsass",
+        "email": "laibakhan12183@yahoo.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "shamsass",
+            "email": "laibakhan12183@yahoo.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06numberguessinggameclibyshamsass_1.0.0_1717345798115_0.3645710768137047"
+    },
+    "_hasShrinkwrap": false
+}

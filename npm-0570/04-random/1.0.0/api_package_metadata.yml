@@ -1,0 +1,54 @@
+{
+    "name": "04-random",
+    "version": "1.0.0",
+    "description": "Printing a string whit random color",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js"
+    },
+    "keywords": [
+        "color",
+        "colors",
+        "random",
+        "print"
+    ],
+    "author": {
+        "name": "Noa"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "colors": "^1.4.0"
+    },
+    "_id": "04-random@1.0.0",
+    "_nodeVersion": "20.4.0",
+    "_npmVersion": "9.7.2",
+    "dist": {
+        "integrity": "sha512-urL981g7ZqMzOnsse+Ot+ZqeXxX98y7kieLiMmh+fyA+xM0wgyIpjI9tDLgJ5DprEB/1zhDjg/TQzdDp/AUFbQ==",
+        "shasum": "186239a80be86e56cfc4a9d1e3c7262fe024e306",
+        "tarball": "https://registry.npmjs.org/04-random/-/04-random-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1136,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICQYZWkEt3VpM+opDQ+SpaXb48o0pPjJY9JWMeIeDZb9AiB9gxElRBUlAJMH/drgmEuVU3XGVcPUOmZXuPhyc9r9eQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "noalevi4345",
+        "email": "noalevi2003@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "noalevi4345",
+            "email": "noalevi2003@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04-random_1.0.0_1706465835159_0.3479475362249038"
+    },
+    "_hasShrinkwrap": false
+}

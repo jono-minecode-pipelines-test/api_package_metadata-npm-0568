@@ -1,0 +1,48 @@
+{
+    "name": "03-selfasa",
+    "version": "1.1.0",
+    "description": "",
+    "main": "myiii_insaddex.js",
+    "scripts": {},
+    "keywords": [],
+    "author": {
+        "name": "harder"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-selfasa@1.1.0",
+    "_nodeVersion": "15.1.0",
+    "_npmVersion": "7.0.8",
+    "dist": {
+        "integrity": "sha512-BbvbKtN64WuOelw4Ik+wd5YQpwidNoTNAEczBMhUUxsNFR2NCdjpwTSd9RGbkqy0c+hSOtNwlltCYPSn7rqfcA==",
+        "shasum": "fda4a356a62f93bffa293a5dd533881b8d69ae4b",
+        "tarball": "https://registry.npmjs.org/03-selfasa/-/03-selfasa-1.1.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 361,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJg3TPwCRA9TVsSAnZWagAApmUP/3sZpmqDXLOxZLNtg+1F\nMsxyP2Gpf6tkOB+j3FCrPeR6osTiQQFZ2fZDqR+szfWRXnLTg2Gpvo5ifldg\ns4iQXXICEzXSlHQeaMtlzCQh+YeyJKtqhCABOE7HCUUjwlHyTSXP/bAO8xSe\nobmVHv/isVDDj3EPS05DVs6h51pJLI1kV85GiWIIELDYInz3CX2LcdUXLWbU\nHfVutxa03kYsSiKljcJMmUezRL5Yt8AoM5bTPUsYKy7VzMTvc9ikOwSe+WYg\nfhrYYHk8uBypeU0Y9ZxFWWFCP/xlWp1vzRKyJLxtZ41geE3351OUQinZHTlw\n1Zbv5sDtuBsoTs8GxapwzNYm/5QoNwPCybrvv2gwVx5F9PXIl7zBdk0A9dVu\nTLi1RVu9R5pS2/jxGvZsZF4EZB2R9ofHYK4QxixwM3hqMD/UN3H/oY1A1Uh8\nVYTbs/RpecELVlOvvDhiNwhCdJMeu2fruhUB+leTbpqPvkDBGCnVxtZ0uMGm\nv8i1KlTiKlRuCofcIFtWF2HDCr80W4jFTmzZu7lvWf40BVMiGtB7Y4qQhTIh\nHt6Vx3yuVeOM7h9avvph8J/bgSPQ24/O0J0fkw3VnJe0O15+IHRz2g+16jmo\nbXV3rO5eGoXvXWfxNSOfqkNH6cgXUkUk2p1ISm8yA3ndCVQ2aPH6xQaTEBuG\nJSId\r\n=75ij\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDDn2l7S4c3CslzGcHMwmpgsk8EUCvtMpgFALb6PwDgEwIgMyLG9Lj/SEqIGIyylyvwVa8Tlv3R2EhyXbDM+f42WIQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "harder",
+        "email": "1595786195@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "harder",
+            "email": "1595786195@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-selfasa_1.1.0_1625109488466_0.4903081433142942"
+    },
+    "_hasShrinkwrap": false
+}

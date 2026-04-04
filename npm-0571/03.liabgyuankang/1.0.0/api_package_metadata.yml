@@ -1,0 +1,49 @@
+{
+    "name": "03.liabgyuankang",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "moment": "^2.29.4"
+    },
+    "devDependencies": {},
+    "description": "",
+    "_id": "03.liabgyuankang@1.0.0",
+    "_nodeVersion": "16.17.0",
+    "_npmVersion": "8.15.0",
+    "dist": {
+        "integrity": "sha512-gPZwHP8AClWQ6c7rQhT8CRgIToJsdGnldY2Elewlv7INJbxQLPkFgQHfIeTJF2WWGAaVxiL+mMO5hwpgovBO2w==",
+        "shasum": "90903f559b4497ccb7b7ccff75e54bc945083ec5",
+        "tarball": "https://registry.npmjs.org/03.liabgyuankang/-/03.liabgyuankang-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 387,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIEkQvQYalbRV2aewO/rlLlS95djrgG4PqVDsITigKhUUAiEA4U7hwuVhcfPeYWm4j/jL89BhEtQ+Xgukyd2l5b33vIc="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjFaArACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqohRAAiqqa9WHu09zHnvYIkG+x9RBsDokw21XaHt8v3xcYDfLq06Zv\r\noH4ubI9Txce+6CQgZ/hIxUuEHiIAnajZIPsHYrlhwi43XSWpSofOpHB32AE2\r\nW8VlZvvBaPp2YFBGPu+XSz7OP+fY0PYJSH6OmGw/z2sXJrOOZeFrpuJOdmJ+\r\ngIhU/JUgbyfOC+waxpCzFDlOU06Sb1iabAYRNPTwkkUeGXeZO0MQCH6/ymLR\r\nf+CwA+1t2Gk3iAQR7Z4pn4bA21asXDKesw1DNZQJvjXGaXEpOabbFazvW6Ly\r\nHt8c1fjFQu3cBT0Qj9wdKcoJd3CKEs1pCR6f/BkHpeTvWuHgcBhjqCYE5dF+\r\nQMUntjQboNzQ+0pJ1JzWh3DppLQjljdhyVRVmLWxoYnx5MqLxCqQsIx3m5iF\r\nqDVYScFFBWcG9znsmBqN6LExpMUa87uMd33dvVJ32ZXtBqmtchXU8+IxIZc3\r\nFXUpT0LmJUKqcwP0LmT+kq3a6ojOGnXVJ5P6cu3SXbNgG50uveIRN3H/doA0\r\nwZtLWBguabLKjWkl/ThqhETj1DOGq9gC2Xas0KVVeYPYEAiGcLDFVG4pv63w\r\nomx8H2V5LC0Iftco5g+b9EQ29AGv3gM5oIr80hCa2QWPwYuhNnmh55cy+7mw\r\nGvuTGuaNZOegUQGX8zCCBfn6IAYZumXUWlY=\r\n=Ak+D\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "liangyuankang",
+        "email": "1546808426@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "liangyuankang",
+            "email": "1546808426@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03.liabgyuankang_1.0.0_1662361643317_0.8078721692400161"
+    },
+    "_hasShrinkwrap": false
+}

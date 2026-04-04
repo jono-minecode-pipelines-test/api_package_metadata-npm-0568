@@ -1,0 +1,56 @@
+{
+    "name": "04-project-contact-num-menu",
+    "version": "1.0.1",
+    "description": "This is a Cli Based Contact Number Menu With Using Typescript , Node.js & inquirer .",
+    "main": "index.js",
+    "type": "module",
+    "types": "inquirer",
+    "bin": {
+        "04-project-contact-num-menu": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Muniza Nabeel"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "04-project-contact-num-menu@1.0.1",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-zkTBimZxt0+9dr3czqXGNJn4M5WfhzGHsivLxcU3ese9Q37nvP9CWWh974EcbMUWEF33wet8unJ/4wktCM8GlQ==",
+        "shasum": "60db710dd3c3c31ce6814979163e6d28808e91ea",
+        "tarball": "https://registry.npmjs.org/04-project-contact-num-menu/-/04-project-contact-num-menu-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 16306,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICL8Prtt9nV6PvHPPfn8BlmTPD2yjkM92YL7lg2Vx/IMAiBtm9oeZlmyJOH/k47GggCNq+nfcAWQ7SDrQs+n7a248Q=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "muniza",
+        "email": "Munizanabeel@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "muniza",
+            "email": "Munizanabeel@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04-project-contact-num-menu_1.0.1_1716921308893_0.24621001203747195"
+    },
+    "_hasShrinkwrap": false
+}

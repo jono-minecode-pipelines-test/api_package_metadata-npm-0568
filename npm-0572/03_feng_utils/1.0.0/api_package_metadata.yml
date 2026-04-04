@@ -1,0 +1,50 @@
+{
+    "name": "03_feng_utils",
+    "version": "1.0.0",
+    "description": "a javascript utils",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "feng",
+        "format"
+    ],
+    "author": {
+        "name": "feng"
+    },
+    "license": "MIT",
+    "_id": "03_feng_utils@1.0.0",
+    "_nodeVersion": "19.8.1",
+    "_npmVersion": "9.5.1",
+    "dist": {
+        "integrity": "sha512-A9hKTPkNSBl0ZZu0CjQ8ldrGShoH9JoCBYSDHZThX/Ah6fMXMH1tsOYPSp1a0NI0hW7y/MeTy+KFxN886SFsBg==",
+        "shasum": "793a4d16be32151d2d17e57463fe9d36e1669054",
+        "tarball": "https://registry.npmjs.org/03_feng_utils/-/03_feng_utils-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 553,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIE0DSxhTUMCskwhO9ixW1PBfaVtmVdKl2w+Pssyee8Y3AiEAm0PRoKoJG6WbxYGsuJACgFWYHkSanXYsZu7Y29cmFJQ="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkORXpACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqCow/7BM+EjM1+vH6g/2jVrpXe9NrG7+KodIaXXXW+0+Kp0MCT4SDy\r\nghvpWZFDBsELjPIPoXkx+FLirdrk1i0e1hBteTnORoRV+jTKUCplSmCjl07B\r\n+OPNyZYoHeYOIj+9fpKxP6QxKfz2FqjEnmtbPW2OzEWWBWvmBvJh3IpiC5Te\r\nYKKQbAfP2uGRiDfnmUuHJjpZBRRj6raTEkmwT7Sc+kS8kr2mhbJLykE+FQY1\r\n97NQYDIDNoAHuK4TXB36rJk/9sKk6/sxuVc7vZOl6a3xKlCe9jOBXs1PrVxL\r\n297XqD3kmzRkWqRTsb12bZPFoqD/BdUMLXL+YiNVId2go6GEAKKVYTNuDhPk\r\nY88/bM7PcPOkK+QEKNt1TGt2k8+fM4qAsUAs9fU+/4IzUlsmwdbI6QhD0qLQ\r\nhXG/8lJgWaOrtFpKKIR8XnJIrHpV9aVIFx7HpJJmLGSeJniH0Qq0CML/J7XC\r\nknaBdPEAWB7+v70pYawvhR6SnPanrQnzxr7ZfNp6JBCzf2jOBpfGnBGuo9XM\r\ngIay793QpCn5wFCz34vQ7xF2Ln2etuNfvPFgtguSPvnlZheOChE0UWKBJ0WT\r\nML7OBo0/Y7xp3jox0tSiKYPE1UtemlltCyGKazuPgyycMUkzQ6LKnc1WVFqe\r\n3zCN4MyjV7bkD2oAL8+5DlkN2zwy88v3hWo=\r\n=4dy2\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "niweifeng",
+        "email": "851915148@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "niweifeng",
+            "email": "851915148@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03_feng_utils_1.0.0_1681462761526_0.6765654943569612"
+    },
+    "_hasShrinkwrap": false
+}
