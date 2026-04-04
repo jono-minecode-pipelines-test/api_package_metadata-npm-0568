@@ -1,0 +1,67 @@
+{
+    "name": "1matrix-wormhole-sdk-cosmwasm-tokenbridge",
+    "version": "1.0.1",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1matrix-wormhole-sdk-cosmwasm-tokenbridge@1.0.1",
+    "maintainers": [
+        {
+            "name": "thanglesotatek",
+            "email": "thang.le@sotatek.com"
+        }
+    ],
+    "dist": {
+        "shasum": "242eba87dab9202dc8f78b5a6b3ebe4e890b4cb9",
+        "tarball": "https://registry.npmjs.org/1matrix-wormhole-sdk-cosmwasm-tokenbridge/-/1matrix-wormhole-sdk-cosmwasm-tokenbridge-1.0.1.tgz",
+        "fileCount": 13,
+        "integrity": "sha512-g9K/jZwWrv9ilOjbwnfuc0WQZ/es6l91iFnYZSz8crTCvBI17TEgSTEe+DVJhea8vaIJLelWFkYXTdhSweQ2eQ==",
+        "signatures": [
+            {
+                "sig": "MEYCIQCUjYtlQnFQWDnq1xUgQyVoGStlJtxy8q+sJYcb5zUxEAIhAM9rUjw5z/TbXgJx/+jydPw5FCskQaawN0bgJiegn1qa",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 45296
+    },
+    "main": "build/index.js",
+    "types": "build/index.d.ts",
+    "module": "build/esm/index.js",
+    "gitHead": "4f6c9cd610a0d51183a9703f432a83b8d9f16c40",
+    "scripts": {
+        "test": "jest",
+        "build": "yarn clean; tsc; tsc -p tsconfig.esm.json",
+        "clean": "rimraf build"
+    },
+    "_npmUser": {
+        "name": "thanglesotatek",
+        "email": "thang.le@sotatek.com"
+    },
+    "_npmVersion": "11.3.0",
+    "description": "",
+    "directories": {},
+    "_nodeVersion": "22.14.0",
+    "dependencies": {
+        "@cosmjs/stargate": "^0.34.0",
+        "@injectivelabs/sdk-ts": "^1.15.42",
+        "@cosmjs/cosmwasm-stargate": "^0.34.0",
+        "1matrix-wormhole-sdk-connect": "^1.0.1",
+        "1matrix-wormhole-sdk-cosmwasm": "^1.0.1",
+        "1matrix-wormhole-sdk-cosmwasm-core": "^1.0.1"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "tsd": "^0.32.0",
+        "jest": "^29.7.0",
+        "rimraf": "^6.0.1",
+        "ts-jest": "^29.3.2",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.8.3",
+        "@types/jest": "^29.5.14",
+        "@types/node": "^22.15.16"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1matrix-wormhole-sdk-cosmwasm-tokenbridge_1.0.1_1752397183870_0.4160316092397802",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}

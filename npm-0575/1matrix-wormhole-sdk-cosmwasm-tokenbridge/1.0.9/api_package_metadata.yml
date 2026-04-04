@@ -1,0 +1,86 @@
+{
+    "name": "1matrix-wormhole-sdk-cosmwasm-tokenbridge",
+    "version": "1.0.9",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1matrix-wormhole-sdk-cosmwasm-tokenbridge@1.0.9",
+    "maintainers": [
+        {
+            "name": "thanglesotatek",
+            "email": "thang.le@sotatek.com"
+        }
+    ],
+    "dist": {
+        "shasum": "7b97c71f37eb3898341896a2c7565b51e8503fdf",
+        "tarball": "https://registry.npmjs.org/1matrix-wormhole-sdk-cosmwasm-tokenbridge/-/1matrix-wormhole-sdk-cosmwasm-tokenbridge-1.0.9.tgz",
+        "fileCount": 18,
+        "integrity": "sha512-yicXe8MOea3KNZXASrm0q8fb0pzysgcZL4hKgMNgBnMNNzV5dRzfJqB9hSXdcnS8lAWZRVfIYPM4sOTkoQodcw==",
+        "signatures": [
+            {
+                "sig": "MEUCID2bFyGOLTKBoXy8x+loCXFhcz5UgWhoLzwWOj1uCh0VAiEA/ofBe0aDZqcWIBxwtZqnh8amf5c1FAX5pjA54GRZqhM=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 53109
+    },
+    "main": "./dist/cjs/index.js",
+    "types": "./dist/cjs/index.d.ts",
+    "module": "./dist/esm/index.js",
+    "exports": {
+        ".": {
+            "import": {
+                "types": "./dist/esm/index.d.ts",
+                "default": "./dist/esm/index.js"
+            },
+            "default": {
+                "types": "./dist/cjs/index.d.ts",
+                "default": "./dist/cjs/index.js"
+            },
+            "require": {
+                "types": "./dist/cjs/index.d.ts",
+                "default": "./dist/cjs/index.js"
+            },
+            "react-native": {
+                "types": "./dist/cjs/index.d.ts",
+                "import": "./dist/esm/index.js",
+                "default": "./dist/cjs/index.js",
+                "require": "./dist/cjs/index.js"
+            }
+        }
+    },
+    "gitHead": "eda614e80d6f928b8a94c421c1136cded435636c",
+    "scripts": {
+        "test": "jest",
+        "build": "yarn clean; yarn build:cjs; yarn build:esm",
+        "clean": "rimraf dist",
+        "build:cjs": "tsc -p ./tsconfig.cjs.json  && echo '{\"type\":\"commonjs\"}' > dist/cjs/package.json",
+        "build:esm": "tsc -p ./tsconfig.esm.json"
+    },
+    "_npmUser": {
+        "name": "thanglesotatek",
+        "email": "thang.le@sotatek.com"
+    },
+    "_npmVersion": "11.3.0",
+    "description": "",
+    "directories": {},
+    "_nodeVersion": "22.14.0",
+    "dependencies": {
+        "1matrix-wormhole-sdk-connect": "^1.0.9",
+        "1matrix-wormhole-sdk-cosmwasm": "^1.0.9"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "jest": "^29.7.0",
+        "rimraf": "^6.0.1",
+        "ts-jest": "^29.3.2",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.8.3",
+        "@types/jest": "^29.5.14",
+        "@types/node": "^22.15.16"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1matrix-wormhole-sdk-cosmwasm-tokenbridge_1.0.9_1752723641618_0.25165922959575027",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}
